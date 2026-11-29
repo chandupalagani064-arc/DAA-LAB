@@ -82,3 +82,16 @@ PRACTICAL 10
                  edges without forming a cycle
   Conclusion ::   Kruskal’s algorithm connects all vertices with minimum total cost and is useful for finding efficient network 
                   connections.
+
+ PRACTICAL 11
+
+ Summary::     The Floyd-Warshall algorithm is used to find the shortest distances between all pairs of vertices in a graph. It 
+                uses dynamic programming to update the distance matrix.
+
+ Conclusion ::   The algorithm successfully finds the shortest paths between all pairs of vertices with a time complexity of O(n³).
+
+PRACTICAL 12
+
+ Summary ::   The Travelling Salesman Problem (TSP) finds the shortest possible route that visits every city exactly once and                        to the starting city. This program checks all possible routes using permutations.
+  
+Conclusion ::   The program successfully finds the minimum travel cost and best path. Its time complexity is O(n!).
